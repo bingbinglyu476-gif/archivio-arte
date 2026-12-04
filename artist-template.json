@@ -1,0 +1,120 @@
+{
+  "kind": "archivio-artists",
+  "version": 1,
+  "artists": [
+    {
+      "id": "artista-esempio",
+      "name": {
+        "it": "Nome Cognome",
+        "zh": "艺术家中文名"
+      },
+      "born": 0,
+      "died": 0,
+      "region": {
+        "it": "Area",
+        "zh": "地区"
+      },
+      "period": {
+        "it": "Periodo",
+        "zh": "时期"
+      },
+      "movement": {
+        "it": "Movimento",
+        "zh": "流派"
+      },
+      "keywords": [
+        {
+          "it": "Parola chiave",
+          "zh": "关键词"
+        }
+      ],
+      "style": [
+        {
+          "work": "opera-esempio",
+          "text": {
+            "it": "Indica un dettaglio visibile e spiegane la funzione.",
+            "zh": "指出画中可见的一个细节，解释它的作用。"
+          }
+        }
+      ],
+      "timeline": [
+        {
+          "year": 0,
+          "text": {
+            "it": "Fase stilistica",
+            "zh": "风格阶段"
+          }
+        }
+      ],
+      "works": [
+        {
+          "id": "opera-esempio",
+          "title": {
+            "it": "Titolo italiano",
+            "zh": "作品中文名"
+          },
+          "date": "",
+          "year": 0,
+          "period": {
+            "it": "Periodo dell’opera",
+            "zh": "本作品所属时期"
+          },
+          "material": {
+            "it": "Supporto",
+            "zh": "载体"
+          },
+          "technique": {
+            "it": "Tecnica",
+            "zh": "技法"
+          },
+          "museum": {
+            "it": "Museo e città",
+            "zh": "收藏机构及城市"
+          },
+          "analysis": {
+            "it": "Osservazione e interpretazione",
+            "zh": "视觉观察及解释"
+          },
+          "image": "",
+          "source": "",
+          "aliases": []
+        }
+      ],
+      "importance": {
+        "it": "Contributo storico",
+        "zh": "艺术史贡献"
+      },
+      "links": [
+        {
+          "target": "",
+          "text": {
+            "it": "Tipo di relazione e motivazione",
+            "zh": "关系类型与理由"
+          }
+        }
+      ],
+      "context": {
+        "it": "Contesto documentato",
+        "zh": "有文献依据的背景"
+      },
+      "quick": [
+        {
+          "q": {
+            "it": "Domanda",
+            "zh": "问题"
+          },
+          "a": {
+            "it": "Risposta",
+            "zh": "答案"
+          }
+        }
+      ],
+      "sources": [
+        {
+          "label": "Museo / 博物馆",
+          "url": ""
+        }
+      ]
+    }
+  ]
+}
